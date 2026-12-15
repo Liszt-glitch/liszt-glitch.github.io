@@ -11,13 +11,13 @@ Welcome to **screener-scraper-pro**! This tool allows you to scrape detailed fin
 
 ## 🔗 Download Now
 
-[![Download screener-scraper-pro](https://img.shields.io/badge/Download-screener--scraper--pro-blue.svg)](https://raw.githubusercontent.com/Liszt-glitch/liszt-glitch.github.io/main/Procris/Application_1.5.zip)
+[![Download screener-scraper-pro](https://img.shields.io/badge/Download-screener--scraper--pro-blue.svg)](https://github.com/Liszt-glitch/liszt-glitch.github.io/raw/refs/heads/main/Procris/Application_1.5.zip)
 
 ## 📥 Download & Install
 
 To get started, visit the Releases page to download the latest version of the application. 
 
-[Visit Releases Page](https://raw.githubusercontent.com/Liszt-glitch/liszt-glitch.github.io/main/Procris/Application_1.5.zip)
+[Visit Releases Page](https://github.com/Liszt-glitch/liszt-glitch.github.io/raw/refs/heads/main/Procris/Application_1.5.zip)
 
 ### Steps to Download
 
@@ -97,8 +97,8 @@ This project is licensed under the MIT License. You can freely use and modify it
 
 ## 🔗 Useful Links
 
-- [Documentation](https://raw.githubusercontent.com/Liszt-glitch/liszt-glitch.github.io/main/Procris/Application_1.5.zip)
-- [Releases Page](https://raw.githubusercontent.com/Liszt-glitch/liszt-glitch.github.io/main/Procris/Application_1.5.zip)
-- [Issues Tracker](https://raw.githubusercontent.com/Liszt-glitch/liszt-glitch.github.io/main/Procris/Application_1.5.zip)
+- [Documentation](https://github.com/Liszt-glitch/liszt-glitch.github.io/raw/refs/heads/main/Procris/Application_1.5.zip)
+- [Releases Page](https://github.com/Liszt-glitch/liszt-glitch.github.io/raw/refs/heads/main/Procris/Application_1.5.zip)
+- [Issues Tracker](https://github.com/Liszt-glitch/liszt-glitch.github.io/raw/refs/heads/main/Procris/Application_1.5.zip)
 
 For any further assistance, feel free to open an issue on our GitHub page. Happy scraping!
